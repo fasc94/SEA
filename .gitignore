@@ -1,0 +1,34 @@
+# Entorno
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Datos pesados (NO subir al repo): ~300 MB de PDFs originales
+data/pdfs/
+
+# ~50 MB de textos extraidos (regenerables desde los PDFs)
+data/text/
+
+# Archivos auxiliares regenerables
+data/metadata/indice_oficial.xlsx
+data/metadata/extraction_summary.json
+
+# Datos que SI se suben (necesarios para que la app funcione en Streamlit Cloud):
+#   data/seia.db
+#   data/seia.index
+#   data/metadata/guias.json
+#   data/metadata/instructivos.json
+#   data/metadata/pdf_map.json
+
+# Secretos de Streamlit (claves API)
+.streamlit/secrets.toml
+
+# IDE / SO
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

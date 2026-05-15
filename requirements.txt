@@ -1,0 +1,26 @@
+# --- Scraper ---
+requests>=2.32.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+tqdm>=4.66.0
+
+# --- Procesamiento de PDFs ---
+pdfplumber>=0.11.0
+pypdf>=4.0.0
+
+# --- Lectura de Excel oficial del SEA ---
+openpyxl>=3.1.0
+
+# --- Base de datos / embeddings ---
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+pandas>=2.2.0
+
+# --- LLM / Embeddings ---
+anthropic>=0.39.0
+# Para embeddings podemos usar voyage-ai (recomendado por Anthropic)
+voyageai>=0.3.0
+
+# --- App web ---
+streamlit>=1.36.0
+python-dotenv>=1.0.0

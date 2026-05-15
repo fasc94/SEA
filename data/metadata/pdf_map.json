@@ -1,0 +1,653 @@
+{
+  "554014dfb47b.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2024/06/24/G011_2004_NOR_ResMarDS90_v1.pdf",
+    "titulo": "Criterios para su aplicación en el Sistema de Evaluación de Impacto Ambiental: Norma de emisión descarga residuos líquidos a aguas marinas y continentales superficiales, D.S. 90/2000 MINSEGPRES.",
+    "tipo": "guia_o_criterio",
+    "anio": 2004,
+    "categoria": "Guías para la aplicación de normas y reglamentos"
+  },
+  "ba50e32cfeea.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2024/06/24/G018_2009_NOR_Laboral_v1.pdf",
+    "titulo": "Aplicación en el Sistema de Evaluación de Impacto Ambiental, Reglamento sobre condiciones sanitarias y ambientales básicas en los lugares de trabajo.",
+    "tipo": "guia_o_criterio",
+    "anio": 2009,
+    "categoria": "Guías para la aplicación de normas y reglamentos"
+  },
+  "bcbf7c5efe55.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2017/12/19/guia_fase_construccion.pdf",
+    "titulo": "Guía para la evaluación de impacto ambiental de la fase de construcción de proyectos.",
+    "tipo": "guia_o_criterio",
+    "anio": 2012,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "ad40c6742e0a.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/guias/guia_monumentos_060213.pdf",
+    "titulo": "Guía de evaluación de monumentos nacionales pertenecientes al patrimonio cultural en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2012,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "f140dbb10dfe.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/guias/Guia_uso_modelo_aguas_subterraneas_seia.pdf",
+    "titulo": "Guía para el uso de modelos de aguas subterráneas en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2012,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "c3eed9dd3d15.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/guias/guia_uso_del_territorio.pdf",
+    "titulo": "Guía para la descripción del uso del territorio en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2013,
+    "categoria": "Guías para la descripción del área de influencia"
+  },
+  "9857622439df.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/guias/Guia_buenas_practicas_relaciones_actores_seia.pdf",
+    "titulo": "Guía de buenas prácticas en las relaciones entre los actores involucrados en proyectos que se presentan al SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2013,
+    "categoria": "Guías sobre Participación Ciudadana (PAC)"
+  },
+  "b6b8a1903226.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/guias/Guia_Reasentamiento_20140609.pdf",
+    "titulo": "Guía para la evaluación de impacto ambiental del reasentamiento de comunidades humanas en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2014,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "9a9f9949cdaa.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/instructivos/Art_148_PAS_bosque_nativo.pdf",
+    "titulo": "Guía trámite PAS del artículo 148 del Reglamento del SEIA: Permiso para corta de bosque nativo.",
+    "tipo": "guia_o_criterio",
+    "anio": 2014,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "ec30cd623bbd.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/instructivos/Art_149_PAS_Corta_de_plantaciones.pdf",
+    "titulo": "Guía trámite PAS del artículo 149 del Reglamento del SEIA: Permiso para la corta de plantaciones en terrenos de aptitud preferentemente forestal.",
+    "tipo": "guia_o_criterio",
+    "anio": 2014,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "48205966643d.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/instructivos/Art_155_PAS_obras_hidraulicas.pdf",
+    "titulo": "Guía trámite PAS del artículo 155 del Reglamento del SEIA: Permiso para la construcción de ciertas obras hidráulicas.",
+    "tipo": "guia_o_criterio",
+    "anio": 2014,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "9be8a2d1b42b.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/migration_files/instructivos/Art_156_PAS_modificacion_cauce.pdf",
+    "titulo": "Guía trámite PAS del artículo 156 del Reglamento del SEIA: Permiso para efectuar modificaciones de cauce.",
+    "tipo": "guia_o_criterio",
+    "anio": 2014,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "662c04c0a42e.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2016/01/20/guia_calidad_del_aire.pdf",
+    "titulo": "Guía calidad del aire en el área de influencia de proyectos que ingresan al SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2015,
+    "categoria": "Guías para la descripción del área de influencia"
+  },
+  "b441709cd67c.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2017/12/19/guia_metodologica_caudal_ambiental.pdf",
+    "titulo": "Guía metodológica para determinar el caudal ambiental para centrales hidroeléctricas en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2016,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "1403e7e04655.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2017/12/19/guia_dp_desarrollo_minero_cobre_y_oro-plata.pdf",
+    "titulo": "Guía para la descripción de proyectos de desarrollo minero de cobre y oro-plata en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2017,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "9fcc0430db02.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2017/12/19/guia_dp_planteles_avicolas.pdf",
+    "titulo": "Guía para la evaluación de impacto ambiental de proyectos de planteles y establos de crianza, engorda, postura o reproducción de animales avícolas.",
+    "tipo": "guia_o_criterio",
+    "anio": 2017,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "75492c950e47.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2017/07/27/web_guia_metodologica_de_actividades_presenciales_del_sea.pdf",
+    "titulo": "Guía metodológica de actividades presenciales del Servicio de Evaluación Ambiental con la ciudadanía.",
+    "tipo": "guia_o_criterio",
+    "anio": 2017,
+    "categoria": "Guías sobre Participación Ciudadana (PAC)"
+  },
+  "814fed9e44d4.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2017/11/24/guia_transpport_171122_web.pdf",
+    "titulo": "Guía para la descripción de la acción del transporte terrestre en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2017,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "719bfa76ee70.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2018/01/24/guia_centrales_solares.pdf",
+    "titulo": "Guía para la descripción de proyectos de centrales solares de generación de energía eléctrica en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2017,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "b5fd0d0cb875.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2019/12/04/guia_pye_impactos_por_olor_190807.pdf",
+    "titulo": "Guía para la predicción y evaluación de impactos por olor en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2017,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "b7746956be70.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2017/12/27/guia_valor_turistico_en_el_seia_27_12_17.pdf",
+    "titulo": "Guía de evaluación de impacto ambiental: valor turístico en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2017,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "fde6fc898e4e.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2018/03/02/pas_131.pdf",
+    "titulo": "Guía trámite PAS del artículo 131 del Reglamento del SEIA: Permiso para realizar trabajos en monumentos históricos.",
+    "tipo": "guia_o_criterio",
+    "anio": 2018,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "bad89e7241bc.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2018/03/02/pas_132.pdf",
+    "titulo": "Guía trámite PAS del artículo 132 del Reglamento del SEIA: Permiso para hacer excavaciones de tipo arqueológico, antropológico y paleontológico.",
+    "tipo": "guia_o_criterio",
+    "anio": 2018,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "b82b96dc57df.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2018/03/02/pas_133.pdf",
+    "titulo": "Guía trámite PAS del artículo 133 del Reglamento del SEIA: Permiso para hacer construcciones nuevas en una zona declarada típica o pintoresca, o para ejecutar obras de reconstrucción o de mera conservación.",
+    "tipo": "guia_o_criterio",
+    "anio": 2018,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "f03d083896dc.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2019/03/13/guia_valor_paisajistico_websea.pdf",
+    "titulo": "Guía para la evaluación de impacto ambiental del valor paisajístico en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2019,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "1826333fef96.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2019/07/15/040619_guia_r_y_v_web.pdf",
+    "titulo": "Guía para la predicción y evaluación de impactos por ruido y vibración en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2019,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "3a0d2a1ffa22.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2019/03/14/guia_sea_pas_160_imprentaweb.pdf",
+    "titulo": "Guía trámite PAS del artículo 160 del Reglamento del SEIA: Permiso para subdividir y urbanizar terrenos rurales o para construcciones fuera de los limites urbanos.",
+    "tipo": "guia_o_criterio",
+    "anio": 2019,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "20dd162994bf.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2019/07/15/190710_dp_inmobiliarios_web.pdf",
+    "titulo": "Guía para la descripción de proyectos inmobiliarios en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2019,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "67ca50f7be23.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2019/03/13/guia_sea_pas_136_web.pdf",
+    "titulo": "Guía trámite PAS del artículo 136 del Reglamento del SEIA: Permiso para establecer un botadero de estériles y acumulación de mineral.",
+    "tipo": "guia_o_criterio",
+    "anio": 2019,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "1b11f02258a6.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2020/03/13/guia_dp_centrales_eolicas_version_2.pdf",
+    "titulo": "Guía para la descripción de centrales eólicas de generación de energía eléctrica en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2020,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "5a14b4256f37.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2020/03/13/guia_aplicacion_ds_38_parques_eolicos_en_el_seia.pdf",
+    "titulo": "Guía para la aplicación del DS N°38, de 2011, del Ministerio del Medio Ambiente, que establece norma de emisión de ruidos generados por fuentes que indica, para proyectos de parques eólicos en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2020,
+    "categoria": "Guías para la aplicación de normas y reglamentos"
+  },
+  "244a9f5d1ecf.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2020/03/13/Guia_AI_SVCGH.pdf",
+    "titulo": "Guía área de influencia de los sistemas de vida y costumbres de grupos humanos en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2020,
+    "categoria": "Guías para la descripción del área de influencia"
+  },
+  "a56ca33daf3e.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2020/03/13/guia_pas_137.pdf",
+    "titulo": "Guía trámite PAS del artículo 137 del Reglamento del SEIA: Permiso para la aprobación del plan de cierre de una faena minera.",
+    "tipo": "guia_o_criterio",
+    "anio": 2020,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "18e3879c6da2.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2020/03/13/guia_pas_135.pdf",
+    "titulo": "Guía trámite PAS del artículo 135 del Reglamento del SEIA: Permiso para la construcción y operación de depósitos de relaves.",
+    "tipo": "guia_o_criterio",
+    "anio": 2020,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "42c1d64d09d2.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2021/03/12/guia_ces_en_el_seia.pdf",
+    "titulo": "Guía para la descripción de proyectos de engorda de salmónidos en mar en el SEIA.",
+    "tipo": "guia_o_criterio",
+    "anio": 2021,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "2d8d85c08a34.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2021/03/12/guia_dp_petroleo_y_gas_en_el_seia_compressed.pdf",
+    "titulo": "Guía para la descripción de proyectos de desarrollo minero de petróleo y gas en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2021,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "c18817e24fba.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2021/03/12/guia_centrales_hidroelectricas_pdf_publicacion_compressed.pdf",
+    "titulo": "Guía para la descripción de centrales de generación de energía hidroeléctrica de potencia menos a 20 MW en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2021,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "6e772d940b42.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2021/03/12/guia_pas_116_finalizada_a_publicar.pdf",
+    "titulo": "Guía trámite PAS del artículo 116 del Reglamento del SEIA: Permiso para realizar actividades de acuicultura.",
+    "tipo": "guia_o_criterio",
+    "anio": 2021,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "f1c7d4aa0383.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/03/09/guia_pas_146.pdf",
+    "titulo": "Guía trámite PAS del artículo 146 del Reglamento del SEIA:  Permiso para la caza o captura de ejemplares de animales de especies protegidas para fines de investigación, para el establecimiento de centros de reproducción o criaderos y para la utilización sustentable del recurso.",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "a71b71e3a6b6.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/08/29/guia_teorica_compensacion_biodiversidad.pdf",
+    "titulo": "Guía para la compensación de la biodiversidad en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "2aa3218f634d.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/03/09/guia_DP_generacion_de_ener_biomasa_biogas.pdf",
+    "titulo": "Guía para la descripción de centrales de generación de energía eléctrica con biomasa y biogás en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "82a568731936.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/02.FEB/28/Guia-Calidad-del-aire_V.4-final.pdf",
+    "titulo": "Guía para el uso de modelos de calidad del aire en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "4c97965409a2.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/03/09/guia_DP_centrales_geotermicas.pdf",
+    "titulo": "Guía para la descripción de centrales geotérmicas de generación de energía eléctrica en el SEIA (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "a935313aeb6c.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/03/08/Guia.pdf",
+    "titulo": "Guía para la evaluación ambiental del riesgo para la salud de la población (segunda edición)",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "597699529bde.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2022/11/04/guia_pas_157_2022_vf.pdf",
+    "titulo": "Guía trámite PAS del artículo 157 del Reglamento del SEIA: Permiso para efectuar obras de regularización o defensa de cauces naturales (segunda edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "c3b0748923bc.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/03/29/Guia-AI-Humedales-SEIA-2023.pdf",
+    "titulo": "Guía área de influencia en humedales en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guías para la descripción del área de influencia"
+  },
+  "aefa3ba0c039.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2022/11/04/guia_metodologica_para_la_descripcion_de_ecosistemas_marinos.pdf",
+    "titulo": "Guía metodológica para la descripción de ecosistemas marinos.",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "ea6ce9a1b5a4.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/06/Guia-EVA-Humedales_2023.pdf",
+    "titulo": "Guía para la predicción y evaluación de impacto ambiental en humedales en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "31f4c4914f4e.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2024/05/09/MET_Compensacion-biodiversidad-2024.pdf",
+    "titulo": "Guía metodológica para la compensación de biodiversidad en ecosistemas terrestres y acuáticos continentales (segunda edición)",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "d4595477dff5.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/08/30/Resolucion_202399101691_Guia_area_influencia_ecosistemas_marinos.pdf",
+    "titulo": "Guia áreas de influencia en ecosistemas marinos",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guías para la descripción del área de influencia"
+  },
+  "04a885aaadb0.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/08/31/Resolucion_202399101698_Guia_participacion_ciudadana_SEA.pdf",
+    "titulo": "Guía de participación ciudadana en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guías sobre Participación Ciudadana (PAC)"
+  },
+  "9ae0d9c32f8e.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/11/24/Resolucion_202399101925_Guia_PCT_VF.pdf",
+    "titulo": "Guía para la participación ciudadana temprana en proyectos que se presentan al SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guías sobre Participación Ciudadana (PAC)"
+  },
+  "3c348c608e81.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2023/01/10/Guia-Efectos-adversos-RNR_2023.pdf",
+    "titulo": "Guía para la evaluación de efectos adversos sobre recursos naturales renovables",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "e16ebba08d52.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2024/03/28/Gu%C3%ADa%20impactos%20ecosistema%20marino%202024.pdf",
+    "titulo": "Guía para la predicción y evaluación de impactos en ecosistemas marinos",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "181429ce3719.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2024/11/11/2024_CC_3_v1.pdf",
+    "titulo": "Guía metodológica para la consideración del cambio climático en el SEIA (tercera edición).",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "369086f709a8.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2024/11/14/Guia_PAS_140_2024.pdf",
+    "titulo": "Guía trámite PAS del artículo 140 del Reglamento del SEIA:  Permiso para la construcción, reparación, modificación y ampliación de cualquier planta de tratamiento de basuras y desperdicios de cualquier clase o para la instalación de todo lugar destinado a la acumulación, selección, industrialización, comercio o disposición final de basuras y desperdicios de cualquier clase.",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "6c3f7b6e87d4.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2024/11/21/2024_Guia%20AI%20Ecoterrestre.pdf",
+    "titulo": "Guía áreas de influencia en ecosistemas terrestres",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Guías para la descripción del área de influencia"
+  },
+  "65793909f657.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/01/14/2025_GSVCGH_2ed.pdf",
+    "titulo": "Guía para la predicción y evaluación de impactos sobre los sistemas de vida y costumbres de grupos humanos en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "be7a82404b41.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/03/21/G_Met_Descripcion_ecosistemas_terrestres_2025_Segunda_edicion.pdf",
+    "titulo": "Guía metodológica para la descripción de ecosistemas terrestres (Segunda Edición)",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "a5ea7e66693a.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/08/4/Guia-EVA-Ecoterrestre25_conres.pdf",
+    "titulo": "Guía para la Predicción y Evaluación de Impactos sobre Ecosistemas Terrestres",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Guías relacionadas al artículo 11 de la Ley N°19.300"
+  },
+  "fdbf73920232.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/10/23/Guia-PAS-138_2025_Res.pdf",
+    "titulo": "Guía trámite PAS del artículo 138 del Reglamento del SEIA: Permiso para la construcción, reparación, modificación y ampliación de cualquier obra pública o particular destinada a la evacuación, tratamiento o disposición final de desagües, aguas servidas de cualquier naturaleza.",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Guías para los Permisos Ambientales Sectoriales (PAS)"
+  },
+  "3b8edd38bc76.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/11/25/Gu%C3%ADa%20Litio%202%20ed%202025.pdf",
+    "titulo": "“Guía para la descripción de proyectos de explotación de litio y otras sustancias minerales desde salares en el SEIA” (segunda edición, 2025)",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "1dd9f5fd82f1.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/12/22/Guia-Met-Gases-2025.pdf",
+    "titulo": "\"Guía metodológica para la estimación y reporte de gases de efecto invernadero y forzantes climáticos de vida corta\"",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Guía sobre metodologías y modelos"
+  },
+  "4699acc835cb.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/03/06/Gu%C3%ADa%20AI_2ed2026b.pdf",
+    "titulo": "Guía áreas de influencia en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2026,
+    "categoria": "Guías para la descripción del área de influencia"
+  },
+  "51ef1b75ec91.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/03/06/2026-DP_Desalinizadoras-2aed-DS17.pdf",
+    "titulo": "Guía para la descripción de proyectos de plantas desalinizadoras en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2026,
+    "categoria": "Guías de descripción de proyectos"
+  },
+  "12e44f3e9509.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/09/21/06_dt_efecto_sombra_en_parque_eolicos.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Efecto sombra intermitente en parques eólicos",
+    "tipo": "guia_o_criterio",
+    "anio": 2021,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "db918e52981a.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/09/21/07_dt_rescate_y_relocalizacion.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Aplicación de la medida de rescate y relocalización",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "5e45b6ae2a29.pdf": {
+    "url_pdf": "http://www.sea.gob.cl/sites/default/files/imce/archivos/2022/09/21/05_dt_recurso_hidrico.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Contenidos técnicos para la evaluación ambiental del recurso hídrico",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "d151ced1c948.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/09/21/04_dt_perturbacion_controlada.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Aplicación de una perturbación controlada",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "6b2413950c30.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2023/01/Ruido%20fauna%20nativa_27.12.2022.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Evaluación de impactos por ruido sobre fauna nativa",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "b7f3a7313a7f.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/09/21/01_dt_efecto_sinergico.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Evaluación del efecto sinérgico asociado a impactos por ruido sobre la salud de la población",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "64cdceb85c83.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/08/31/dt_ruido_submarino.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Predicción y evaluación de impacto por ruido submarino",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "3bdbb230ceb3.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/09/28/criterio_de_evaluacion_articulo_7b_rseia_proyectos_inmobiliarios_compressed.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Contenidos técnicos para la evaluación del impacto sobre la libre circulación, conectividad y tiempos de desplazamiento en proyectos inmobiliarios",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "ea8d9f808943.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/09/21/03_dt_objetos_de_proteccion.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Objetos de protección",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "dc7d5d020451.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2022/11/11/criterios_tecnicos_campanas_de_terreno_fauna_terrestre.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Contenidos técnicos para campañas de terreno de fauna terrestre y validación de datos",
+    "tipo": "guia_o_criterio",
+    "anio": 2022,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "a696241d79b8.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/02.FEB/23/DT-Salmonicultura-en-AP_2023.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Evaluación ambiental de proyectos de salmonicultura en mar localizados en o próximo a un área protegida",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "885d974b8ddf.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/08/22/DT-Efecto-corona_2023.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Consideraciones para la predicción y evaluación de las emisiones de ruido audible asociado al efecto corona en proyectos de transmisión eléctrica",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "19fbb574babb.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/06/28/DT-Radiacion-electromagnetica_2023.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Evaluación de impactos por radiación electromagnética en proyectos de transmisión eléctrica",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "1de4327ed53e.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/09/08/DT_Zonas-Saturadas_MP_2023.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Impacto de emisiones en zonas saturadas por material particulado respirable MP10 y material particulado fino MP2,5",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "a2b2213fa7f3.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/09/28/Resolucion_202399101760_DT_Metodologias_2023.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Alcances y principios metodológicos para la evaluación de los impactos ambientales",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "3cae2b54f817.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2023/11/10/Resolucion_202399101883_DT_Cambio_climatico_en_recursos_hidricos_2023.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Cambio climático en la evaluación ambiental del recurso hídrico",
+    "tipo": "guia_o_criterio",
+    "anio": 2023,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "52bc895abb8a.pdf": {
+    "url_pdf": "https://sea.gob.cl/sites/default/files/imce/archivos/2024/05/31/DT_ComponentePatrimonialArqueologico_1ed2024.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Caracterización del componente patrimonio cultural arqueológico",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "9cc3e3f9f51e.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2024/08/30/DT_Reg-Sedimentologico_2024.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Alteración del régimen sedimentológico",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "44adbc782c0e.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2024/11/25/2024_DT_ImpAcumulativo.pdf",
+    "titulo": "Criterio de Evaluación en el SEIA: Metodologías para la consideración de los impactos acumulativos y sinérgicos",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "c8e749a17589.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2024/12/30/DT_Normas_24_conres.pdf",
+    "titulo": "Criterio de Evaluación en el SEIA: Uso de normas de referencia",
+    "tipo": "guia_o_criterio",
+    "anio": 2024,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "5b9601ca6b9b.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/05/30/DT_Golondrias%20de%20mar_2ed.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Golondrinas de mar en el SEIA. Segunda Edición",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "869a02a013e3.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/08/27/DT_Paleontolog%C3%ADa_v22025.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Caracterización del componente patrimonio cultural paleontológico",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "b28258abb0cb.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2025/10/16/Criterio%20de%20evaluaci%C3%B3n%20Monitoreos%20Participativos.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Lineamientos técnicos para el desarrollo de monitoreos participativos en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2025,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "ac7c11ee4ea7.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/01/20/DT_Datacenter.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Introducción a proyectos de Data Center",
+    "tipo": "guia_o_criterio",
+    "anio": 2026,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "f38892fc02cc.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/01/30/DT_Aves-quiropteros_2026_resoluci%C3%B3n.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Aves y quirópteros en proyectos de líneas de transmisión eléctrica y parques eólicos",
+    "tipo": "guia_o_criterio",
+    "anio": 2026,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "db2c12c450f3.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/03/06/DT_Introduccion-H2V%20DS17.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: introducción a los proyectos de hidrógeno verde",
+    "tipo": "guia_o_criterio",
+    "anio": 2026,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "99c79a4999f3.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/03/06/2026-DT-Descripcion-integradaH2V-DS%2017.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Descripción integrada de proyectos para la generación de hidrógeno verde en el SEIA",
+    "tipo": "guia_o_criterio",
+    "anio": 2026,
+    "categoria": "Criterio de evaluación en el SEIA"
+  },
+  "1aa3715336f8.pdf": {
+    "url_pdf": "https://www.sea.gob.cl/sites/default/files/imce/archivos/2026/03/06/2026-DT_Almacenamiento-Energia-DS%2017.pdf",
+    "titulo": "Criterio de evaluación en el SEIA: Introducción a proyectos de almacenamiento de energía",
+    "tipo": "guia_o_criterio",
+    "anio": 2026,
+    "categoria": "Criterio de evaluación en el SEIA"
+  }
+}
